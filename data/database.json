@@ -1,0 +1,721 @@
+{
+  "visits": [
+    {
+      "id": "v-1793898802295-80",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_dfokbzgh",
+      "ip": "::ffff:127.0.0.1",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T17:13:22.295Z"
+    },
+    {
+      "id": "v-1793894503805-253",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T16:01:43.805Z"
+    },
+    {
+      "id": "v-1793894493455-823",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-05T16:01:33.455Z"
+    },
+    {
+      "id": "v-1793893189104-874",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-05T15:39:49.104Z"
+    },
+    {
+      "id": "v-1793893176833-500",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-05T15:39:36.833Z"
+    },
+    {
+      "id": "v-1793892812388-841",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/privacy.html",
+      "timestamp": "2026-11-05T15:33:32.388Z"
+    },
+    {
+      "id": "v-1793892807162-566",
+      "page": "Privacy Policy",
+      "path": "/privacy.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T15:33:27.162Z"
+    },
+    {
+      "id": "v-1793892106635-923",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T15:21:46.635Z"
+    },
+    {
+      "id": "v-1793892106100-487",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T15:21:46.100Z"
+    },
+    {
+      "id": "v-1793892103602-526",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T15:21:43.602Z"
+    },
+    {
+      "id": "v-1793892079934-42",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-05T15:21:19.934Z"
+    },
+    {
+      "id": "v-1793727852148-86",
+      "page": "Products & Signboards",
+      "path": "/products.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/products.html",
+      "timestamp": "2026-11-03T17:44:12.148Z"
+    },
+    {
+      "id": "v-1793727559620-944",
+      "page": "Products & Signboards",
+      "path": "/products.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-03T17:39:19.620Z"
+    },
+    {
+      "id": "v-1793727556491-533",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/contact.html",
+      "timestamp": "2026-11-03T17:39:16.504Z"
+    },
+    {
+      "id": "v-1793727397668-103",
+      "page": "Contact Us",
+      "path": "/contact.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-03T17:36:37.668Z"
+    },
+    {
+      "id": "v-1793727145281-982",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/services.html",
+      "timestamp": "2026-11-03T17:32:25.281Z"
+    },
+    {
+      "id": "v-1793724499022-888",
+      "page": "Our Services",
+      "path": "/services.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-11-03T16:48:19.022Z"
+    },
+    {
+      "id": "v-1793723865969-224",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:5000/",
+      "timestamp": "2026-11-03T16:37:45.969Z"
+    },
+    {
+      "id": "v-1793723113676-939",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/contact.html",
+      "timestamp": "2026-11-03T16:25:13.676Z"
+    },
+    {
+      "id": "v-1793723109277-298",
+      "page": "Contact Us",
+      "path": "/contact.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:25:09.277Z"
+    },
+    {
+      "id": "v-1793723087387-495",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:24:47.387Z"
+    },
+    {
+      "id": "v-1793723083139-869",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:24:43.139Z"
+    },
+    {
+      "id": "v-1793722696020-567",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:5000/",
+      "timestamp": "2026-11-03T16:18:16.020Z"
+    },
+    {
+      "id": "v-1793722684895-454",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:18:04.895Z"
+    },
+    {
+      "id": "v-1793722659434-740",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:17:39.434Z"
+    },
+    {
+      "id": "v-1793722657404-95",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:17:37.404Z"
+    },
+    {
+      "id": "v-1793722654401-255",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:17:34.401Z"
+    },
+    {
+      "id": "v-1793722571682-867",
+      "page": "Contact Us",
+      "path": "/contact.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/offers.html",
+      "timestamp": "2026-11-03T16:16:11.682Z"
+    },
+    {
+      "id": "v-1793722569824-868",
+      "page": "Special Offers & Deals",
+      "path": "/offers.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-03T16:16:09.824Z"
+    },
+    {
+      "id": "v-1793722568306-784",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-11-03T16:16:08.306Z"
+    },
+    {
+      "id": "v-1793722567285-534",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/products.html",
+      "timestamp": "2026-11-03T16:16:07.285Z"
+    },
+    {
+      "id": "v-1793722565547-414",
+      "page": "Products & Signboards",
+      "path": "/products.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/services.html",
+      "timestamp": "2026-11-03T16:16:05.547Z"
+    },
+    {
+      "id": "v-1793722564135-456",
+      "page": "Our Services",
+      "path": "/services.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/about.html",
+      "timestamp": "2026-11-03T16:16:04.135Z"
+    },
+    {
+      "id": "v-1793722562260-830",
+      "page": "About Us",
+      "path": "/about.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/index.html",
+      "timestamp": "2026-11-03T16:16:02.260Z"
+    },
+    {
+      "id": "v-1793722560253-984",
+      "page": "The Unique Arts",
+      "path": "/index.html",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/products.html",
+      "timestamp": "2026-11-03T16:16:00.253Z"
+    },
+    {
+      "id": "v-1793722545361-965",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-03T16:15:45.362Z"
+    },
+    {
+      "id": "v-1793639666592-68",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-11-02T17:14:26.592Z"
+    },
+    {
+      "id": "v-1793635305481-82",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-11-02T16:01:45.481Z"
+    },
+    {
+      "id": "v-1793625490132-495",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:5000/",
+      "timestamp": "2026-11-02T13:18:10.132Z"
+    },
+    {
+      "id": "v-1793625454391-796",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-11-02T13:17:34.391Z"
+    },
+    {
+      "id": "v-1792234119833-772",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-10-17T10:48:39.833Z"
+    },
+    {
+      "id": "v-1792234090163-145",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-10-17T10:48:10.163Z"
+    },
+    {
+      "id": "v-1792232180841-969",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-10-17T10:16:20.841Z"
+    },
+    {
+      "id": "v-1792232174995-439",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "Direct",
+      "timestamp": "2026-10-17T10:16:14.995Z"
+    },
+    {
+      "id": "v-1792230165745-39",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-10-17T09:42:45.745Z"
+    },
+    {
+      "id": "v-1792229968287-557",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-10-17T09:39:28.287Z"
+    },
+    {
+      "id": "v-1792229919976-400",
+      "page": "The Unique Arts",
+      "path": "/",
+      "sessionId": "sess_e7hcn478",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "referrer": "http://localhost:3000/",
+      "timestamp": "2026-10-17T09:38:39.976Z"
+    },
+    {
+      "id": "v-1",
+      "page": "Home",
+      "path": "/",
+      "sessionId": "sess-8492",
+      "ip": "103.24.88.12",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0",
+      "referrer": "Google Search",
+      "timestamp": "2026-10-17T09:35:28.327Z"
+    },
+    {
+      "id": "v-2",
+      "page": "Products",
+      "path": "/products.html",
+      "sessionId": "sess-8492",
+      "ip": "103.24.88.12",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0",
+      "referrer": "Direct",
+      "timestamp": "2026-10-17T09:36:08.327Z"
+    },
+    {
+      "id": "v-3",
+      "page": "Services",
+      "path": "/services.html",
+      "sessionId": "sess-3201",
+      "ip": "157.42.110.45",
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4) Safari/605.1.15",
+      "referrer": "WhatsApp",
+      "timestamp": "2026-10-17T09:27:28.327Z"
+    },
+    {
+      "id": "v-4",
+      "page": "Offers",
+      "path": "/offers.html",
+      "sessionId": "sess-1944",
+      "ip": "49.36.172.90",
+      "userAgent": "Mozilla/5.0 (Android 14; Mobile) Chrome/122.0.0.0",
+      "referrer": "Facebook Ads",
+      "timestamp": "2026-10-17T09:14:08.327Z"
+    },
+    {
+      "id": "v-5",
+      "page": "Contact",
+      "path": "/contact.html",
+      "sessionId": "sess-9821",
+      "ip": "103.24.88.12",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0",
+      "referrer": "Google Search",
+      "timestamp": "2026-10-17T09:00:48.327Z"
+    },
+    {
+      "id": "v-6",
+      "page": "About Us",
+      "path": "/about.html",
+      "sessionId": "sess-5542",
+      "ip": "27.56.240.11",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)",
+      "referrer": "Direct",
+      "timestamp": "2026-10-17T08:37:28.327Z"
+    }
+  ],
+  "pageViewsCount": {
+    "/": 169,
+    "/index.html": 107,
+    "/products.html": 87,
+    "/services.html": 69,
+    "/offers.html": 54,
+    "/about.html": 42,
+    "/contact.html": 62,
+    "/privacy.html": 1
+  },
+  "orders": [
+    {
+      "id": "UA-ORD-1001",
+      "customerName": "Vikramaditya Sahay",
+      "customerPhone": "9835124700",
+      "items": [
+        {
+          "id": "visiting-cards",
+          "name": "Visiting Cards",
+          "price": 499,
+          "qty": 2,
+          "specs": "Velvet Matte 350 GSM"
+        }
+      ],
+      "totalAmount": 998,
+      "status": "Completed",
+      "notes": "Delivery near Doranda, Ranchi. High priority.",
+      "createdAt": "2026-10-15T09:37:28.327Z"
+    },
+    {
+      "id": "UA-ORD-1002",
+      "customerName": "Anita Roy",
+      "customerPhone": "9431189020",
+      "items": [
+        {
+          "id": "led-signboard",
+          "name": "LED Signboard (Acrylic 3D)",
+          "price": 3499,
+          "qty": 1,
+          "specs": "8x3 ft Warm Backlit Samsung LED"
+        }
+      ],
+      "totalAmount": 3499,
+      "status": "In Production",
+      "notes": "Storefront on Main Road, Ranchi. Site survey completed.",
+      "createdAt": "2026-10-16T09:37:28.327Z"
+    },
+    {
+      "id": "UA-ORD-1003",
+      "customerName": "Amitesh Verma",
+      "customerPhone": "9122345678",
+      "items": [
+        {
+          "id": "standees",
+          "name": "Roll-Up Standees",
+          "price": 899,
+          "qty": 2,
+          "specs": "6x3 ft Star Flex Aluminum Base"
+        }
+      ],
+      "totalAmount": 1798,
+      "status": "Pending",
+      "notes": "Required for medical conference at Morabadi.",
+      "createdAt": "2026-10-17T05:37:28.327Z"
+    },
+    {
+      "id": "UA-ORD-1004",
+      "customerName": "Pooja Agarwal",
+      "customerPhone": "9708912345",
+      "items": [
+        {
+          "id": "stickers",
+          "name": "Custom Stickers",
+          "price": 399,
+          "qty": 3,
+          "specs": "Die-cut vinyl pack of 50"
+        }
+      ],
+      "totalAmount": 1197,
+      "status": "Pending",
+      "notes": "Logo stickers for bakery packaging.",
+      "createdAt": "2026-10-17T07:37:28.327Z"
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "ENQ-201",
+      "name": "Dr. S. K. Mishra",
+      "phone": "9431122334",
+      "service": "LED Signboards",
+      "details": "Need 12ft x 4ft clinic LED signage with blue backlighting in Bariatu, Ranchi.",
+      "status": "New",
+      "createdAt": "2026-10-17T06:37:28.327Z"
+    },
+    {
+      "id": "ENQ-202",
+      "name": "Hotel Arya Grand",
+      "phone": "9304155667",
+      "service": "ACP Signboards and Fabrication",
+      "details": "Complete front facade ACP cladding with illuminated 3D steel letters.",
+      "status": "Contacted",
+      "createdAt": "2026-10-15T21:37:28.327Z"
+    },
+    {
+      "id": "ENQ-203",
+      "name": "Ranchi Cafe 99",
+      "phone": "9835778899",
+      "service": "Neon & Acrylic Glow Signs",
+      "details": "Custom neon wall quote for cafe interior photo-wall.",
+      "status": "Quote Sent",
+      "createdAt": "2026-10-14T09:37:28.327Z"
+    }
+  ],
+  "logins": [
+    {
+      "id": "LOG-9055",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "::1",
+      "status": "Success",
+      "loginTime": "2026-11-03T16:25:39.055Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+    },
+    {
+      "id": "LOG-4980",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "::1",
+      "status": "Success",
+      "loginTime": "2026-10-17T10:50:14.980Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+    },
+    {
+      "id": "LOG-9056",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "::1",
+      "status": "Success",
+      "loginTime": "2026-10-17T10:23:09.056Z",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+    },
+    {
+      "id": "LOG-6248",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "::1",
+      "status": "Success",
+      "loginTime": "2026-10-17T10:20:26.248Z",
+      "userAgent": "node"
+    },
+    {
+      "id": "LOG-8945",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "::1",
+      "status": "Success",
+      "loginTime": "2026-10-17T09:59:08.945Z",
+      "userAgent": "node"
+    },
+    {
+      "id": "LOG-3266",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "::1",
+      "status": "Success",
+      "loginTime": "2026-10-17T09:57:53.266Z",
+      "userAgent": "node"
+    },
+    {
+      "id": "LOG-01",
+      "username": "admin",
+      "role": "Administrator",
+      "ip": "127.0.0.1",
+      "status": "Success",
+      "loginTime": "2026-10-17T09:07:28.327Z",
+      "userAgent": "Chrome 124.0 on Windows"
+    },
+    {
+      "id": "LOG-02",
+      "username": "vikram.sahay@gmail.com",
+      "role": "Customer",
+      "ip": "103.24.88.12",
+      "status": "Success",
+      "loginTime": "2026-10-16T09:37:28.327Z",
+      "userAgent": "Mobile Chrome on Android"
+    }
+  ]
+}

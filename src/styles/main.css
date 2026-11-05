@@ -1,0 +1,277 @@
+/* ==========================================================================
+   THE UNIQUE ARTS - CORE DESIGN SYSTEM
+   Modern, Architectural Signage & Fabrication Brand Aesthetic
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --bg-darkest: #070a0f;
+  --bg-primary: #0b0f17;
+  --bg-secondary: #101622;
+  --bg-card: #151d2c;
+  --bg-card-hover: #1a2438;
+  --bg-elevated: #1e293f;
+  --bg-overlay: rgba(7, 10, 15, 0.85);
+
+  /* Light / Neutral Surfaces for contrast */
+  --bg-surface-light: #f8fafc;
+  --bg-surface-subtle: #f1f5f9;
+
+  /* Typography Colors */
+  --text-pure-white: #ffffff;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #8492a6;
+  --text-disabled: #475569;
+
+  /* Brand Signature Accent (Matching Front Page Vibrant Gold / Yellow) */
+  --accent-orange: #f5b301;
+  --accent-orange-light: #fef08a;
+  --accent-orange-dark: #d99a00;
+  --accent-orange-glow: rgba(245, 179, 1, 0.35);
+  --accent-gradient: linear-gradient(135deg, #f5b301 0%, #e0a300 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #ffd043 0%, #f5b301 100%);
+
+  /* Neon Signage Illumination Accents */
+  --neon-gold: #f5b301;
+  --neon-cyan: #00e5ff;
+  --neon-amber-glow: 0 0 20px rgba(245, 179, 1, 0.5);
+  --neon-orange-glow: 0 0 25px rgba(245, 179, 1, 0.6);
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.15);
+  --border-accent: rgba(245, 179, 1, 0.4);
+
+  /* Status & Classification Badges */
+  --badge-actual-bg: rgba(16, 185, 129, 0.12);
+  --badge-actual-text: #34d399;
+  --badge-actual-border: rgba(16, 185, 129, 0.3);
+
+  --badge-inspiration-bg: rgba(245, 158, 11, 0.12);
+  --badge-inspiration-text: #fbbf24;
+  --badge-inspiration-border: rgba(245, 158, 11, 0.3);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 35px -5px var(--accent-orange-glow);
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Max Widths */
+  --max-width: 1280px;
+}
+
+/* Base Reset & Standards */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-pure-white);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(2.25rem, 5vw, 3.75rem); }
+h2 { font-size: clamp(1.85rem, 3.5vw, 2.75rem); }
+h3 { font-size: clamp(1.35rem, 2.5vw, 1.85rem); }
+h4 { font-size: 1.25rem; font-weight: 600; }
+p { color: var(--text-secondary); margin-bottom: 1rem; }
+p:last-child { margin-bottom: 0; }
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Container & Layout */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.section {
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
+  position: relative;
+}
+
+.section-alt {
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Section Header Typography */
+.section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 3.5rem auto;
+}
+
+.section-header.text-left {
+  text-align: left;
+  margin-left: 0;
+}
+
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 1rem;
+  border-radius: var(--radius-full);
+  background: rgba(245, 179, 1, 0.15);
+  border: 1px solid rgba(245, 179, 1, 0.45);
+  color: #b45309;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  margin-bottom: 1rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2rem, 3.8vw, 2.85rem);
+  font-weight: 900;
+  line-height: 1.15;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  color: #475569;
+  line-height: 1.65;
+}
+
+/* Section Alt (Dark Navy Backdrop) */
+.section-alt {
+  background-color: #080f1d;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.section-alt .section-title {
+  color: #ffffff;
+}
+
+.section-alt .section-subtitle {
+  color: #94a3b8;
+}
+
+.section-alt .section-tag {
+  color: var(--accent-orange);
+  background: rgba(245, 179, 1, 0.15);
+  border-color: rgba(245, 179, 1, 0.45);
+}
+
+/* Classification Badges */
+.badge-classification {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.725rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+}
+
+.badge-classification.actual-work {
+  background: var(--badge-actual-bg);
+  color: var(--badge-actual-text);
+  border: 1px solid var(--badge-actual-border);
+}
+
+.badge-classification.design-inspiration {
+  background: var(--badge-inspiration-bg);
+  color: var(--badge-inspiration-text);
+  border: 1px solid var(--badge-inspiration-border);
+}
+
+/* Accessible Focus States */
+:focus-visible {
+  outline: 2px solid var(--accent-orange);
+  outline-offset: 3px;
+}
+
+/* Visually Hidden for screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
