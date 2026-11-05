@@ -29,3 +29,4 @@ desktop.ini
 # Gravitas Runtime
 .gravitas/
 .agents/
+.firebase/
