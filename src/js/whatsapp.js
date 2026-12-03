@@ -1,10 +1,10 @@
 /**
  * The Unique Arts - WhatsApp Enquiry URL Utility
  * Strictly conforms to prompt specifications:
- * Primary Number: +91 93041 64701 (wa.me/919304164701)
+ * Primary Number: +91 88930 44909 (wa.me/918893044909)
  */
 
-export const WA_PHONE_NUMBER = "919304164701";
+export const WA_PHONE_NUMBER = "918893044909";
 
 /**
  * Generates properly URL-encoded WhatsApp link

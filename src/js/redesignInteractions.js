@@ -195,7 +195,7 @@ function setupCartSystem() {
       }
 
       const text = `Hello The Unique Arts, I would like to order the following from your website:%0A%0A${itemsList}%0A%0A*Total: ₹${total}*%0A%0APlease let me know how to proceed.`;
-      window.open(`https://wa.me/919304164701?text=${text}`, '_blank');
+      window.open(`https://wa.me/918893044909?text=${text}`, '_blank');
     });
   }
 }
@@ -243,7 +243,7 @@ function setupOrderModal() {
       }
 
       const text = `Hello The Unique Arts, I want to order:%0A*Product:* ${prodName}%0A*Quantity:* ${qty}%0A*Customer Name:* ${name}%0A*Phone:* ${phone}%0A*Notes:* ${notes || 'Standard specifications'}`;
-      window.open(`https://wa.me/919304164701?text=${text}`, '_blank');
+      window.open(`https://wa.me/918893044909?text=${text}`, '_blank');
       modalOverlay.classList.remove('active');
       showToast('Order recorded & sent to WhatsApp!');
     });

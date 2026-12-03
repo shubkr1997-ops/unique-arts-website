@@ -13,7 +13,7 @@ export const BUSINESS_INFO = {
     {
       display: "+91 93041 64701",
       raw: "+919304164701",
-      isPrimaryWhatsApp: true,
+      isPrimaryWhatsApp: false,
       label: "Sales & Project Inquiries"
     },
     {
@@ -24,8 +24,8 @@ export const BUSINESS_INFO = {
     }
   ],
   whatsapp: {
-    number: "919304164701",
-    display: "+91 93041 64701",
+    number: "918893044909",
+    display: "+91 88930 44909",
     defaultMessage: "Hello The Unique Arts, I would like to enquire about your signage, fabrication, and printing services. Please contact me to discuss my requirements."
   },
   locations: [

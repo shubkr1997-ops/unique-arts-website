@@ -20,7 +20,7 @@ console.assert(SERVICES.length === 12, `Expected 12 services, got ${SERVICES.len
 SERVICES.forEach(s => {
   console.assert(s.id && s.name && s.shortDescription && s.whatsappMessage, `Incomplete service: ${s.name}`);
   const sampleUrl = getServiceEnquiryUrl(s.name);
-  console.assert(sampleUrl.startsWith('https://wa.me/919304164701?text='), `Invalid WA URL for service: ${s.name}`);
+  console.assert(sampleUrl.startsWith('https://wa.me/918893044909?text='), `Invalid WA URL for service: ${s.name}`);
 });
 console.log(`✓ All ${SERVICES.length} services verified with matching WhatsApp prefill hooks.`);
 
